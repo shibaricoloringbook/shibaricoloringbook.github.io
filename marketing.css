@@ -150,3 +150,8 @@ body,button,input,textarea,select,.windowbar,.retro-nav #links a,.menu-toggle,.h
 .shop-home .about-contact, .shop-home .mauthor { background-color: #F3A2BE; background-image: none; }
 .shop-home .events { background-color: #C6E6E3; }
 
+/* Minimal repair: independent, symmetrical envelope folds. */
+.gift-banner .gift-envelope {background:#f6a0bb;}
+.gift-banner .gift-envelope::before {content:"";position:absolute;inset:0;background:url("decorations/envelope-pocket.svg") center/100% 100% no-repeat;pointer-events:none;}
+.gift-banner .gift-fold {background:url("decorations/envelope-flap.svg") center/100% 100% no-repeat;filter:none;}
+#envelope .pocket {background:url("decorations/envelope-pocket.svg") center/100% 100% no-repeat;}
