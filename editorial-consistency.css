@@ -30,3 +30,31 @@ body#top .shop-home #publishers{padding-top:clamp(35px,6.4vw,86px)!important;pad
 .book-image-link:hover img,.event-image-link:hover img,.book-image-link:focus-visible img,.event-image-link:focus-visible img {filter:brightness(.84) contrast(.76) brightness(1.22);}
 }
 @media(prefers-reduced-motion:reduce){.book-image-link img,.event-image-link img{transition:none;}}
+
+
+/* Mobile: retain only the artist heading, portrait and biography. */
+@media (max-width:700px) {
+  body#top main.shop-home .about-contact #author.scrap-author > :not(h2):not(.author-copy),
+  body#top main.shop-home .about-contact #author.scrap-author .author-copy > .mock-decor {
+    display:none!important;
+    animation:none!important;
+    transform:none!important;
+  }
+  body#top main.shop-home .about-contact > .motion-layer {display:none!important;}
+  body#top main.shop-home .about-contact #author.scrap-author {
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:center!important;
+    gap:16px!important;
+    min-height:0!important;
+    height:auto!important;
+    padding:36px 0 28px!important;
+    overflow:hidden!important;
+  }
+  body#top main.shop-home .about-contact #author.scrap-author .author-copy {
+    box-sizing:border-box!important;
+    width:94%!important;
+    margin:0 auto!important;
+    grid-template-columns:minmax(0,1fr)!important;
+  }
+}
