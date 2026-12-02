@@ -1,0 +1,45 @@
+/* Barbie Lipstick — Artist’s Edition — reversible visual layer */
+:root{--lipstick:#c21868;--ink:#432039;--pink:#ffb5d8;--mint:#a9e9e5;--paper:#fffcfa}
+body{color:var(--ink);background:var(--paper)}
+.retro-nav{background:#ffb5d8;border-bottom:3px double var(--lipstick)}
+.retro-nav #links a{color:#70204b}.retro-nav #links a:hover,.retro-nav #links a[aria-current]{background:var(--mint);outline-color:var(--ink)}
+.shop-home .mhero{background:#f8d3e1 url('decorations/cloud-original.png') center/cover;min-height:520px}
+.shop-home .hero-copy{background:transparent;background-image:none}.shop-home .mhero h1{color:#bd1968;text-shadow:2px 2px #fffcfa}
+.shop-home .feature-1{background:#ffb5d8}.shop-home .feature-2{background:#a9e9e5}
+.shop-home .purchase-with-gift,.shop-home .mpublishers{background:#fffcfa}
+.shop-home section.gift-banner{background:#a9e9e5;border:1px solid #70204b;border-radius:3px;box-shadow:5px 5px #70204b}
+.shop-home .about-contact,.shop-home .mauthor{background:#ffb5d8}.shop-home .events{background:#a9e9e5}
+.cta,.gift-launch{border:1px solid #70204b;box-shadow:3px 3px #70204b;border-radius:0}.cta.primary,.gift-launch{background:#c21868;color:white}.cta:hover,.gift-launch:hover{box-shadow:1px 1px #70204b;transform:translate(2px,2px)}
+dialog#gift-window,dialog#popup{border:3px outset #fffcfa;border-radius:0;background:#fffcfa;box-shadow:7px 7px #43203980;color:#70204b}dialog .windowbar{background:#a9e9e5;color:#432039;border-bottom:2px solid #70204b;font-family:monospace}dialog .windowbar button{background:#ffb5d8;border:2px outset white;border-radius:0}
+.volume.v2{--page:#a9e9e5;--ink:#28545b}.volume:not(.v2){--page:#ffb5d8;--ink:#70204b}.artist-page{background:#fffcfa}
+@media(max-width:1050px){.retro-nav #links{background:#ffb5d8}}
+@media(max-width:700px){.shop-home .mhero{min-height:0}.shop-home section.gift-banner{border-radius:3px}}
+@media(prefers-reduced-motion:reduce){.cta:hover,.gift-launch:hover{transform:none}}
+
+/* Clean, flat candy colours; retain cloud artwork. */
+.shop-home .msample,.shop-home .mcontact,.shop-home .feature-2,.shop-home .events,.shop-home section.gift-banner{background:#a9e9e5;background-image:none;background-blend-mode:normal}
+.shop-home .feature-1,.shop-home .purchase-with-gift{background:#ffd9ea}
+.shop-home .about-contact,.shop-home .mauthor{background:#ffb5d8}
+.shop-home .mpublishers,.artist-page article,.mauthor .author-copy{background:#fffcfa}
+.cta.primary,.gift-launch{background:#c21868;color:#fff}
+.shop-home .mhero h1{text-shadow:2px 2px #fff}
+/* V9.7: unified brand palette, independent of book content */
+:root{--lipstick:#EF328C;--pink:#FF91C5;--mint:#A9E9E5;--paper:#FFFCFA;--ink:#70204B}
+body .retro-nav{background:#FF91C5;border-color:#70204B;color:#70204B}
+body .retro-nav .brand,body .retro-nav #links a{color:#70204B}
+body .retro-nav #links a:hover,body .retro-nav #links a[aria-current]{background:#FFD9EA;outline-color:#70204B;color:#70204B}
+body .retro-nav .menu-toggle{background:#FFD9EA;color:#70204B;border-color:#70204B}
+@media(max-width:1050px){body .retro-nav #links{background:#FF91C5;border-color:#70204B}}
+.shop-home{color:#70204B;background:#FFFCFA}
+.shop-home .mbooks,.shop-home .feature-1,.shop-home .purchase-with-gift{background:#FFD9EA;color:#70204B}
+.shop-home .feature-2,.shop-home .events,.shop-home .mcontact,.shop-home section.gift-banner{background:#A9E9E5;color:#70204B}
+.shop-home .about-contact,.shop-home .mauthor{background:#FF91C5;color:#70204B}
+.shop-home .mpublishers,.artist-page article,.shop-home .mauthor .author-copy{background:#FFFCFA;color:#70204B}
+.shop-home .mhero h1,.shop-home h2,.shop-home h3{color:#70204B}
+.shop-home .mhero .hero-copy{z-index:6;background:transparent}
+.shop-home .mhero .punk-deco.cameo{left:1%;bottom:2%;width:clamp(36px,5vw,72px);z-index:1;pointer-events:none}
+@media(max-width:700px){.shop-home .mhero .punk-deco.cameo{bottom:1%;width:36px}}
+.shop-home .cta.primary,.volume:not(.v2) .cta.primary,.gift-banner .gift-launch,#gift-window #open-gift,#gift-window #gift-download{background:#EF328C;color:#241020!important;border-color:#70204B}
+.shop-home .cta.primary,.volume:not(.v2) .cta.primary,.gift-banner .gift-launch,#gift-window #open-gift,#gift-window #gift-download{background:#B91660;color:#fff!important}
+.gift-banner .gift-launch:hover,#gift-window #open-gift:hover,#gift-window #gift-download:hover{background:#95104C;color:#fff!important}
+.volume:not(.v2){--page:#FFD9EA;--paper:#FFFCFA;--ink:#70204B}

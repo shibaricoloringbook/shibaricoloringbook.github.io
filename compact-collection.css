@@ -1,0 +1,17 @@
+/* Two-volume collection and personal photo collage. */
+.shop-home #books.mbooks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;}
+.shop-home #books .collection-title{grid-column:1/-1;text-align:center;margin:0;padding:12px 0 20px;color:#bd0034;font:400 clamp(30px,3vw,42px)/1.1 Alice,Georgia,serif;}
+.shop-home #books .book-feature{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding:24px 18px;min-width:0;}
+.shop-home #books .book-feature>.book-image-link:first-child{width:auto;max-width:90%;height:clamp(220px,38vh,350px);max-height:none;object-fit:contain;}
+.shop-home #books .book-feature .book-copy{gap:10px;}
+.shop-home #books .book-copy h3{font-size:clamp(26px,3vw,38px);line-height:1.1;}
+.shop-home #books .book-copy p{font-size:15px;line-height:1.4;}
+.shop-home #books .book-copy .cta{padding:11px 18px;}
+.shop-home #books .book-sticker{width:55px;}
+.shop-home #books .purchase-info{grid-column:1/-1;}
+.shop-home #author.mauthor{isolation:isolate;overflow:hidden;padding:70px 0;}
+.shop-home #author .author-copy{width:70%;max-width:850px;padding:28px;background:#fff!important;border:1px solid #d8a6b7;z-index:2;}
+.shop-home #author>h2{z-index:2;text-align:center;}
+.author-photo-layer{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden;}
+.shop-home #author .author-photo{position:absolute;left:var(--x);top:var(--y);width:var(--w);max-width:none;height:auto;aspect-ratio:var(--ratio,4/3);object-fit:cover;margin:0;border:5px solid white;box-shadow:0 3px 12px #63223b26;transform:translate(-50%,-50%) translate(var(--px,0px),var(--py,0px)) rotate(var(--rot));will-change:transform;}
+@media(max-width:700px){.shop-home #books.mbooks{grid-template-columns:1fr;}.shop-home #books .book-feature>.book-image-link:first-child{height:clamp(240px,65vw,330px);}.shop-home #author.mauthor{padding:50px 0 100px;}.shop-home #author .author-copy{width:86%;padding:20px;}.shop-home #author .author-photo{width:calc(var(--w)*1.4);}}

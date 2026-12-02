@@ -1,0 +1,16 @@
+/* Volume 2 only — flat blue palette */
+body.volume.v2 .volume-main { --page:#D6EBF3; --paper:#DADEE1; --ink:#447F98; --lipstick:#447F98; --pink:#B9D8E1; --mint:#B9D8E1; background:var(--page); color:var(--ink); }
+.v2 .volume-main { color:#294e60; }
+.v2 .volume-main h1,.v2 .volume-main h2,.v2 .purchase-info h3 { color:#447F98; }
+.v2 .intro { background:#B9D8E1; padding-block:24px; }
+.v2 .book-specs div { border-color:#629BB5; }
+.v2 .placeholder,.v2 .purchase-info { background:#DADEE1; color:#294e60; border-color:#629BB5; }
+.v2 .volume-main .cta { background:#B9D8E1; color:#294e60; border-color:#447F98; box-shadow:3px 3px #447F98; }
+.v2 .volume-main .cta.primary { background:#447F98; color:white; border-color:#447F98; }
+.v2 .volume-main .cta:hover { box-shadow:1px 1px #447F98; }
+.v2 .purchase-links a { color:#294e60; }
+.v2 .purchase-links a:hover { background:#447F98; color:white; }
+.v2 .volume-main footer { color:#447F98; }
+body.volume.v2{background:#D6EBF3}
+.v2 .volume-main .book-specs,.v2 .volume-main .cover-stage{background:#DADEE1;color:#294e60}
+.v2 .volume-main .book-price{color:#294e60}

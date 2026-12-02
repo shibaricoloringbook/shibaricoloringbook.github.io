@@ -1,0 +1,8 @@
+/* Shared geometry: homepage is the reference. */
+html { scrollbar-gutter: stable; }
+body .retro-nav { box-sizing:border-box; position:sticky; inset:0 0 auto; width:100%; margin:0; padding:12px 2%; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:12px; overflow:visible; border:0; border-bottom:0!important; z-index:100; font:400 16px/1.2 system-ui,sans-serif; }
+body .retro-nav #links { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:3px 7px; margin:0; padding:0; }
+body .retro-nav #links a { box-sizing:border-box; display:block; font:400 16px/1.2 system-ui,sans-serif; letter-spacing:0; padding:8px 5px; margin:0; border:0; white-space:nowrap; text-decoration:none; }
+body .retro-nav .menu-toggle { display:none; font:400 16px/1.2 system-ui,sans-serif; margin:0; padding:8px; border:1px solid #B90030; }
+@media(max-width:1050px){body .retro-nav .menu-toggle{display:block}body .retro-nav #links{display:none;position:absolute;top:100%;left:0;right:0;padding:12px 20px;max-height:75vh;overflow:auto;border-bottom:0!important}body .retro-nav.open #links{display:grid;justify-content:stretch}}
+@media print{body .retro-nav{display:none!important}}

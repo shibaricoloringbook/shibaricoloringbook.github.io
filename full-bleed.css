@@ -1,0 +1,26 @@
+/* Editorial canvas, no enclosing card */
+.shop-home .about-contact{display:block!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;gap:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important;}
+.shop-home #author.scrap-author{box-sizing:border-box;display:block;width:100%!important;max-width:none!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;min-height:0!important;padding:clamp(45px,5vw,80px) 0 clamp(60px,6vw,100px)!important;background:#f1c1d8 url('decorations/light-pink.webp') repeat!important;position:relative;overflow:hidden!important;}
+.shop-home #author.scrap-author>h2{background:none!important;box-shadow:none!important;border:0!important;padding:0!important;margin:0 0 22px 22%!important;text-align:left!important;transform:none!important;font:400 clamp(30px,4vw,55px)/1.1 Georgia,serif!important;}
+.shop-home #author.scrap-author .author-copy{display:grid;grid-template-columns:minmax(0,30%) minmax(0,1fr);width:65%!important;max-width:none!important;margin:0 0 0 19%!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important;gap:clamp(14px,2vw,32px);align-items:center;}
+.shop-home #author .author-bio{background:#d6ebf3!important;padding:clamp(20px,2.6vw,40px);position:relative;line-height:1.55;text-align:left;}
+.shop-home #author .portrait{width:100%;height:auto!important;max-height:none!important;object-fit:contain!important;border-radius:10px!important;}
+.shop-home #author .author-copy .star{width:clamp(75px,9vw,145px)!important;bottom:-38px;right:-25px;z-index:10!important;}
+.shop-home #author .snap{box-shadow:none;padding:0;background:none;}
+.shop-home #author .snap img{max-height:none;border-radius:5px;}
+.shop-home #author .decor,.shop-home #author .mock-decor{max-height:none;}
+.shop-home #author .cloud-accent{z-index:0;opacity:.85;max-width:24%;}
+.shop-home #publishers .publisher-layout>figure>img{border-radius:10px!important;}
+.shop-home .about-contact>.mcontact{margin:0!important;max-width:none!important;border-radius:0!important;}
+@media(max-width:700px){.shop-home #author.scrap-author{display:flex!important;flex-wrap:wrap;justify-content:center;gap:12px;padding:30px 12px!important;}.shop-home #author.scrap-author>h2{margin:0 0 10px!important;width:100%;text-align:left!important;}.shop-home #author.scrap-author .author-copy{width:100%!important;margin:0!important;grid-template-columns:1fr;gap:16px;}.shop-home #author .portrait{max-width:230px;margin:auto;}.shop-home #author .author-copy .star{right:4px;bottom:-22px;width:70px!important;}.shop-home #author .snap,.shop-home #author .decor,.shop-home #author .mock-decor{position:relative;left:auto;top:auto;width:28%;max-width:28%;}.shop-home #author .cloud-accent{display:none;}}
+
+/* Portrait and biography share a single blue paper surface. */
+.shop-home #author.scrap-author .author-copy{box-sizing:border-box;background:#D6EBF3!important;padding:clamp(18px,2.5vw,38px)!important;overflow:visible!important;}
+.shop-home #author.scrap-author .author-copy .author-bio{background:transparent!important;padding:0!important;box-shadow:none!important;border:0!important;}
+.shop-home #author.scrap-author .author-copy .portrait{position:static!important;inset:auto!important;transform:none!important;width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;border-radius:8px!important;margin:0!important;}
+@media(max-width:700px){.shop-home #author.scrap-author .author-copy .portrait{max-width:230px!important;margin:auto!important;}}
+
+/* Organic cloud cutouts, scoped to author section */
+.shop-home #author .cloud-accent{height:auto!important;object-fit:contain!important;opacity:.95;max-width:32%;width:30%;pointer-events:none;}
+.shop-home #author .cloud-accent:first-of-type{left:70%;top:72%;}
+@media(max-width:700px){.shop-home #author .cloud-accent{display:block;position:absolute;max-width:40%;width:40%;left:0;top:0;opacity:.65;}.shop-home #author .cloud-accent:first-of-type{left:60%;top:auto;bottom:0;}}

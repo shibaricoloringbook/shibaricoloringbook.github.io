@@ -1,0 +1,7 @@
+
+.scrap-author{background:#f5dce5 url('decorations/clouds.webp') center 45%/cover!important;}
+.scrap-author .portrait,#publishers .publisher-layout>figure>img{border-radius:18px!important;object-fit:contain!important;object-position:center top!important;height:auto!important;}
+.scrap-author .loose-cut,.scrap-author .loose-angel,.scrap-author .loose-pencils{border:0!important;background:transparent!important;box-shadow:none!important;padding:0!important;max-height:none;object-fit:contain;pointer-events:none;}
+.scrap-author .loose-pencils{z-index:1;max-width:20%;}
+.scrap-author .loose-angel{max-width:12%;}
+@media(max-width:600px){.scrap-author .loose-pencils,.scrap-author .loose-angel{max-width:28%;}}

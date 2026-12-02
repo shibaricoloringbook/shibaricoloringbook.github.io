@@ -1,0 +1,10 @@
+/* Decorative layers only: no impact on layout or navigation. */
+.decor-host{position:relative;isolation:isolate;overflow:visible}
+.decor-host .floating-decor{position:absolute;z-index:2;pointer-events:none;user-select:none;width:clamp(70px,13vw,170px);height:auto;margin:0;max-width:none;bottom:-24px;opacity:1;transform:translateX(var(--rest,0px));transition:transform 1.15s cubic-bezier(.2,.7,.2,1),opacity .7s ease;}
+.floating-decor.from-right{right:-24px;--rest:0px;--entry:55px}.floating-decor.from-left{left:-24px;--rest:0px;--entry:-55px}
+.decor-host .floating-decor:not(.arrived){transform:translateX(var(--entry)) rotate(8deg);opacity:0}
+.canvas .edge-art.waiting{opacity:0}
+.canvas .edge-art.decor-sway:not(.waiting) img{animation:decor-breathe 6s ease-in-out 1 both;transform-origin:center}
+@keyframes decor-breathe{0%,100%{rotate:0deg}50%{rotate:2deg}}
+@media(max-width:850px){.decor-host .floating-decor{width:85px;bottom:-16px}.floating-decor.from-right{right:-17px}.floating-decor.from-left{left:-17px}.volume-main .intro{padding-inline:12px}.mobile .decor-host{padding-bottom:48px}}
+@media(prefers-reduced-motion:reduce){.decor-host .floating-decor,.decor-host .floating-decor:not(.arrived){opacity:1;transform:none;transition:none}.canvas .edge-art.decor-sway img{animation:none!important}}

@@ -1,0 +1,10 @@
+/* Photographic fragments on the canvas, not new content sections. */
+.shop-home .editorial-publishers,.shop-home .editorial-books,.shop-home .editorial-about{position:relative;isolation:isolate;overflow:hidden;}
+.shop-home .editorial-publishers::before,.shop-home .editorial-publishers::after,.shop-home .editorial-books::before,.shop-home .editorial-about::before{content:'';position:absolute;pointer-events:none;z-index:-1;background-size:contain;background-repeat:no-repeat;}
+.shop-home .editorial-publishers::before{background-image:url('decorations/editorial/markers.webp');width:190px;height:300px;left:-105px;top:12%;transform:rotate(-18deg)}
+.shop-home .editorial-publishers::after{background-image:url('decorations/editorial/pencils.webp');width:200px;height:230px;right:-105px;bottom:-65px;transform:rotate(16deg)}
+.shop-home .editorial-books::before{background-image:url('decorations/editorial/print.webp');width:160px;height:220px;left:-90px;top:40%;transform:rotate(-13deg)}
+.shop-home .editorial-about::before{background-image:url('decorations/editorial/manga.webp');width:180px;height:150px;right:-105px;bottom:0;transform:rotate(12deg)}
+.shop-home .editorial-publishers .publisher-layout{position:relative;z-index:1;background:#FFF0F4;}
+.shop-home .editorial-books>article,.shop-home .editorial-books>.purchase-info,.shop-home .editorial-about>div{position:relative;z-index:1;}
+@media(max-width:1250px){.shop-home .editorial-publishers::before,.shop-home .editorial-publishers::after,.shop-home .editorial-books::before,.shop-home .editorial-about::before{display:none}}
