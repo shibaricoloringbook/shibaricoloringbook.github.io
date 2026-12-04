@@ -1,6 +1,6 @@
 /* Two-volume collection and personal photo collage. */
 .shop-home #books.mbooks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;}
-.shop-home #books .collection-title{grid-column:1/-1;text-align:center;margin:0;padding:12px 0 20px;color:#bd0034;font:400 clamp(30px,3vw,42px)/1.1 Alice,Georgia,serif;}
+.shop-home #books .collection-title{grid-column:1/-1;text-align:center;margin:0;padding:12px 0 20px;color:#bd0034;font:400 clamp(30px,3vw,42px)/1.1 Georgia,serif;}
 .shop-home #books .book-feature{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding:24px 18px;min-width:0;}
 .shop-home #books .book-feature>.book-image-link:first-child{width:auto;max-width:90%;height:clamp(220px,38vh,350px);max-height:none;object-fit:contain;}
 .shop-home #books .book-feature .book-copy{gap:10px;}
