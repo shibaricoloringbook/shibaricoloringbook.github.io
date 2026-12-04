@@ -1,7 +1,7 @@
 /* Shared editorial type scale, excluding the approved hero and navigation. */
 :root{--editorial-body:16px;--editorial-leading:1.6;--editorial-heading:clamp(28px,3vw,42px);--editorial-subheading:clamp(19px,2vw,24px)}
-.shop-home section:not(.mhero) h2, .shop-home #author h2, body.volume main h2, body.diary main h2{font-family:Alice,Georgia,serif!important;font-size:var(--editorial-heading)!important;font-weight:400!important;line-height:1.15!important}
-.shop-home section:not(.mhero) h3, body.volume main h3{font-family:Alice,Georgia,serif!important;font-size:var(--editorial-subheading)!important;font-weight:400!important;line-height:1.25!important}
+.shop-home section:not(.mhero) h2, .shop-home #author h2, body.volume main h2, body.diary main h2{font-family:Georgia,serif!important;font-size:var(--editorial-heading)!important;font-weight:400!important;line-height:1.15!important}
+.shop-home section:not(.mhero) h3, body.volume main h3{font-family:Georgia,serif!important;font-size:var(--editorial-subheading)!important;font-weight:400!important;line-height:1.25!important}
 .shop-home section:not(.mhero) p:not(.edition-kicker), .shop-home #author .author-bio, .shop-home #author .author-bio p, body.volume main p,body.volume main li,body.diary main p{font-family:system-ui,sans-serif!important;font-size:var(--editorial-body)!important;line-height:var(--editorial-leading)!important}
 .shop-home #sample .gift-copy p{font-style:normal!important;font-weight:400!important}
 body#top .shop-home #publishers{padding-top:clamp(35px,6.4vw,86px)!important;padding-bottom:clamp(35px,6.4vw,86px)!important}
