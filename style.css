@@ -7,6 +7,3 @@
 
 /* Text-link feedback only */
 .shop-home a:not(:has(img,svg)):not([role="button"]):not([class*="btn"]):not([class*="button"]):active {color:#a60030!important;background-color:#ffe0eb!important;text-decoration-color:#a60030!important;}
-.shop-home #author .author-bio a.artist-link {color:#a60030!important;text-decoration:none!important;border-bottom:1px solid currentColor;display:inline-block;}
-.shop-home #author .author-bio a.artist-link:hover {color:#850024!important;background-color:#fff0f5!important;}
-.shop-home #author .author-bio a.artist-link:active {color:#fff!important;background-color:#a60030!important;}
