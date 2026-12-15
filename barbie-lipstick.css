@@ -3,7 +3,7 @@
 body{color:var(--ink);background:var(--paper)}
 .retro-nav{background:#ffb5d8;border-bottom:3px double var(--lipstick)}
 .retro-nav #links a{color:#70204b}.retro-nav #links a:hover,.retro-nav #links a[aria-current]{background:var(--mint);outline-color:var(--ink)}
-.shop-home .mhero{background:#f8d3e1 url('decorations/cloud-original.png') center/cover;min-height:520px}
+.shop-home .mhero{background:#f8d3e1 url('decorations/cloud-original.webp') center/cover;min-height:520px}
 .shop-home .hero-copy{background:transparent;background-image:none}.shop-home .mhero h1{color:#bd1968;text-shadow:2px 2px #fffcfa}
 .shop-home .feature-1{background:#ffb5d8}.shop-home .feature-2{background:#a9e9e5}
 .shop-home .purchase-with-gift,.shop-home .mpublishers{background:#fffcfa}

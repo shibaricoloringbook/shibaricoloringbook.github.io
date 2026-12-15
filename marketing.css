@@ -48,7 +48,7 @@ body,button,input,textarea,select,.windowbar,.retro-nav #links a,.menu-toggle,.h
 @media(max-width:600px){.mauthor .author-copy{grid-template-columns:1fr;width:88%;padding:30px 20px;}.mauthor .author-copy .portrait{width:65%;margin:auto;}.mauthor .author-bio{font-size:15px;}}
 
 /* V9.3.4 */
-.shop-home .mhero{background:#F8D3E1 url('decorations/cloud-original.png') center 45%/cover;}
+.shop-home .mhero{background:#F8D3E1 url('decorations/cloud-original.webp') center 45%/cover;}
 .shop-home .hero-copy,.shop-home .mpublishers,.shop-home .events,.artist-page article{background:#FFFCFA url('decorations/light-cream.webp') repeat;}
 .shop-home .feature-1,.artist-page{background:#F8D3E1 url('decorations/light-pink.webp') repeat;background-blend-mode:normal;}
 .shop-home .feature-2{background:#B7D0E8;}.shop-home .msample{background:#B4E4DF;}.hero-art:before{background:#F8D3E1;}
