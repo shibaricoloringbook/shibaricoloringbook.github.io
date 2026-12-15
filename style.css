@@ -12,3 +12,7 @@
 :is(a[href*="artist.html"],a[href$="#events"],a[href^="mailto:info@shibaricoloringbook.com"],a[href*="volume-1.html"],a[href*="volume-2.html"]):hover, :is(a[href*="artist.html"],a[href$="#events"],a[href^="mailto:info@shibaricoloringbook.com"],a[href*="volume-1.html"],a[href*="volume-2.html"]):hover * {color:#ff0000!important;-webkit-text-fill-color:#ff0000!important;}
 :is(a[href*="artist.html"],a[href$="#events"],a[href^="mailto:info@shibaricoloringbook.com"],a[href*="volume-1.html"],a[href*="volume-2.html"]):hover {text-decoration:underline!important;}
 a.artist-link {background:transparent!important;border:0!important;padding:0!important;box-shadow:none!important;text-decoration:underline!important;}
+
+/* Exhibition report text link */
+a[href="https://designfestagallery.com/tokyo-la-nuit/"]:not(:has(img)):hover, a[href="https://designfestagallery.com/tokyo-la-nuit/"]:not(:has(img)):hover * , a[href="https://designfestagallery.com/tokyo-la-nuit/"]:not(:has(img)):active, a[href="https://designfestagallery.com/tokyo-la-nuit/"]:not(:has(img)):active * {color:#ff0000!important;-webkit-text-fill-color:#ff0000!important;}
+a[href="https://designfestagallery.com/tokyo-la-nuit/"]:not(:has(img)):hover {text-decoration:underline!important;}
