@@ -31,3 +31,6 @@ body.volume .volume-main h1,body.volume .volume-main h2,body.volume .volume-main
 body.volume.v1 .volume-main h2{background-color:#F3C8DD;}
 body.volume.v2 .volume-main h2{background-color:#D6EBF3;}
 @media(max-width:700px){body.volume.v1,body.volume.v2{background-image:none!important;}}
+
+/* Keep book preview button labels white during interaction. */
+.shop-home #books .book-copy a.cta.primary:is(:hover,:active,:focus-visible){color:#fff!important;}
